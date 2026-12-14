@@ -5,7 +5,7 @@ runs:
   using: 'composite'
   steps:
     - name: Set up pnpm
-      uses: wevm/actions/vendor/pnpm/action-setup/v6@b518cf981b50a4c745a8b7335fc693f34b108a75
+      uses: wevm/actions/vendor/pnpm/action-setup/v6@a48ae01b0813ecd847b1edfaaff27c7271c9a6fb
 
     - name: Set up Node
       uses: actions/setup-node@v7
