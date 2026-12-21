@@ -45,7 +45,7 @@ export async function read<value>(
       return undefined
     }
   })()
-  if (!entry?.at || entry.value === undefined || now - entry.at > ttl) return undefined
+  if (typeof entry?.at !== 'number' || !Number.isFinite(entry.at) || entry.value === undefined || now - entry.at > ttl) return undefined
   return entry.value
 }
 
